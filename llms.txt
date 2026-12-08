@@ -1,0 +1,20 @@
+# CryptoEngine — public case study
+
+> A market analysis and notification engine for crypto: event-driven ingestion,
+> deterministic evaluation on closed bars, fail-closed cost gates, replayable
+> research, audit logging, and single-item notifications.
+
+## Facts
+
+- Public repository: case-study site only; no application source code.
+- Source repository: private.
+- Commercial analysis edition: no exchange order execution, no private API
+  credentials, no custody, no investment advice.
+- It is decision support, not a profit guarantee.
+- Stack: Go, Python/FastAPI, PostgreSQL, Next.js, Docker, GitHub Actions.
+- Demo data is synthetic.
+
+## Links
+
+- Site: https://hisashi9899.github.io/cryptoEngine-case-study/
+- GitHub: https://github.com/Hisashi9899
